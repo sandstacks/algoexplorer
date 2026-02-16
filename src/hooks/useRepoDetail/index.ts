@@ -1,0 +1,1 @@
+export { useRepo, useRepoIssues, useRepoRelease, useRepoReadme } from "./useRepoDetail";
